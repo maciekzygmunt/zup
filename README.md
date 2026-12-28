@@ -160,4 +160,4 @@ Checks: `bun run typecheck`, `bun run lint`, `bun test`. Schema changes: edit
 
 ## License
 
-[MIT](LICENSE)
+[MIT](LICENSE) © [Maciej Zygmunt](https://zygmunt.xyz)
